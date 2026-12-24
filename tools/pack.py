@@ -5,7 +5,8 @@
 
     python tools/pack.py            -> dist/world-market-map.zip, dist/world-market-map-demo.html, dist/SHA256SUMS.txt
 
-Only files that git knows go in. The same input always gives the same ZIP, byte for byte.
+Only files that git knows go in. The same input gives the same ZIP, byte for byte. (Python 3.14 on Windows compresses
+the same files a little differently, so a ZIP made there has another checksum.)
 """
 import hashlib
 import re
