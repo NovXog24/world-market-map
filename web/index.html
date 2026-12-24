@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World Market Map</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/css/map.css">
+<link rel="stylesheet" href="/css/views.css">
+<link rel="stylesheet" href="/css/countries.css">
+</head>
+<body>
+<p class="demo" role="note">DEMO: every price on this page is made up. Country figures are real (World Bank).</p>
+<main id="main"></main>
+<footer>
+<p>World Market Map by <a href="https://github.com/NovXog24" rel="noopener">Novid Atkinson</a>, Uncommon Eco. <a href="https://github.com/NovXog24/world-market-map" rel="noopener">Free software</a> under the GNU AGPL-3.0. It runs on your computer and only your computer can open it.</p>
+<p>Prices: Yahoo Finance through yfinance (unofficial, delayed). Crypto: CoinGecko. Charts: <a href="https://www.tradingview.com/" rel="noopener">TradingView</a> Lightweight Charts. Country data: World Bank, mledoze/world-countries, Natural Earth. Exchange rates: <a href="https://www.exchangerate-api.com" rel="noopener">Rates By Exchange Rate API</a>.</p>
+<p>For learning and research. It can be late or wrong, and nothing here is advice to buy or sell anything.</p>
+</footer>
+<script src="/vendor/lightweight-charts.js"></script>
+<script src="/vendor/world/d3-array.min.js"></script>
+<script src="/vendor/world/d3-geo.min.js"></script>
+<script src="/vendor/world/topojson-client.min.js"></script>
+<script src="/js/chart.js"></script>
+<script src="/js/market-map.js"></script>
+<script src="/js/countries.js"></script>
+<script src="/js/views.js"></script>
+</body>
+</html>

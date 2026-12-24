@@ -1,0 +1,31 @@
+/* World Market Map. Copyright (C) 2026 Novid Atkinson, https://github.com/NovXog24. SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Market map: dark gutters, group strips, red to gray to green by % change. */
+.gm{background:#11151d;color:#e8edf6;border:1px solid #283044;border-radius:10px;margin:0 0 14px;padding:12px 14px 14px;font:12px/1.4 Inter,system-ui,sans-serif}
+.gm-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.gm-eyebrow{font:600 10px ui-monospace,monospace;letter-spacing:.12em;color:#e05aa8}
+.gm h1{margin:2px 0;font:700 24px Inter,system-ui,sans-serif;color:#f4f7fc;letter-spacing:-.02em}
+.gm-status{font:11px ui-monospace,monospace;color:#8a93a6}
+.gm-ctrls{display:flex;gap:8px;flex-wrap:wrap}
+.gm-seg{display:flex;background:#0c1017;border:1px solid #283044;border-radius:6px;padding:2px}
+.gm .gm-seg button{all:unset;cursor:pointer;padding:4px 9px;border-radius:4px;font:500 11px Inter,system-ui,sans-serif;color:#8a93a6}
+.gm .gm-seg button[aria-pressed=true]{background:#2a3347;color:#fff}
+.gm .gm-seg button:focus-visible{outline:2px solid #e05aa8}
+.gm-canvas{position:relative;background:#0b0e14;border-radius:4px;overflow:hidden;user-select:none}
+.gm-group{position:absolute;box-sizing:border-box;border:1px solid #0b0e14;background:#0b0e14}
+.gm-glabel{height:17px;padding:1px 5px;font:700 11px Inter,system-ui,sans-serif;color:#dfe5ef;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gm-slabel{position:absolute;height:13px;padding:0 4px;font:600 9.5px Inter,system-ui,sans-serif;color:#aeb7c8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:2;pointer-events:none}
+.gm-tile{position:absolute;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;color:#fff;cursor:pointer;text-shadow:0 1px 1px #0007;transition:filter .1s}
+.gm-tile b{font-family:Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;white-space:nowrap}
+.gm-tile span{font-family:ui-monospace,monospace;opacity:.95;line-height:1.1}
+.gm-tile:hover,.gm-mtile:hover{filter:brightness(1.25);outline:1px solid #fff;z-index:3}
+.gm-tile[data-s=""]{cursor:default}
+.gm-legend{display:flex;justify-content:center;gap:1px;margin:8px 0 12px}
+.gm-legend span{min-width:52px;text-align:center;font:10px ui-monospace,monospace;color:#fff;padding:2px 0}
+.gm-macro{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+.gm-mlabel{font:700 11px Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#dfe5ef;margin-bottom:4px}
+.gm-mtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:2px}
+.gm-mtile{display:flex;flex-direction:column;align-items:center;justify-content:center;height:50px;cursor:pointer;color:#fff;text-shadow:0 1px 1px #0007}
+.gm-mtile b{font:600 11px Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95%}.gm-mtile span{font:11px ui-monospace,monospace}
+.gm-src{margin-top:10px;font-size:10px;color:#8a93a6}
+.gm-tt{border-collapse:collapse;margin-top:5px;font:11px ui-monospace,monospace}.gm-tt td{padding:1px 10px 1px 0}
+@media(max-width:640px){.gm-ctrls{width:100%}.gm-seg{flex:1 1 auto;flex-wrap:wrap}}

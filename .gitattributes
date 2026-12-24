@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.webp binary
+web/vendor/** -text linguist-vendored
+data/** -text linguist-vendored
+requirements.lock linguist-generated
