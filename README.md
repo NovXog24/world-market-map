@@ -9,9 +9,20 @@ Made by **[Novid Atkinson](https://github.com/NovXog24)** · Austin, Texas · fo
 
 *Real screens, filmed in Silence, my own assistant system, where this map comes from. Prices of 23 December 2026.*
 
+## Get it
+
+| You want | Take this | It needs |
+|---|---|---|
+| **To look at it now** | **[Open the demo in your browser](https://novxog24.github.io/market-map/)** (made-up prices) | nothing |
+| **The real map** | **[Download world-market-map.zip](https://github.com/NovXog24/world-market-map/releases/latest/download/world-market-map.zip)** (0.6 MB) | Python |
+| **The demo in one file,** for offline or to show someone | [Download world-market-map-demo.html](https://github.com/NovXog24/world-market-map/releases/latest/download/world-market-map-demo.html) (3.7 MB) | a browser |
+| **The code** | `git clone https://github.com/NovXog24/world-market-map` | Git, Python |
+
+GitHub builds these files from this code after all tests pass, with [checksums](https://github.com/NovXog24/world-market-map/releases/latest/download/SHA256SUMS.txt) and a signed proof of where they come from.
+
 ## Start it
 
-You need [Python 3.12 or newer](https://www.python.org/downloads/). Press the green **Code** button above, choose **Download ZIP** and unpack it. Then:
+You need [Python 3.12 or newer](https://www.python.org/downloads/). [Download the ZIP](https://github.com/NovXog24/world-market-map/releases/latest/download/world-market-map.zip) and unpack it. Then:
 
 | Your computer | What to do |
 |---|---|
